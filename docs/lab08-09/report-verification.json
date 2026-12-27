@@ -1,0 +1,78 @@
+{
+	"laboratory": "8-9",
+	"theme": "Internet provider administration frontend",
+	"verified_at": "2026-12-27T14:41:06.232Z",
+	"frontend_url": "http://127.0.0.1:5173",
+	"api_base_url": "http://localhost:4000/v1",
+	"lint": {
+		"command": "pnpm run lint",
+		"exit_code": 0
+	},
+	"production_build": {
+		"command": "pnpm run build",
+		"exit_code": 0,
+		"warning": "Main chunk exceeds 500 kB after minification"
+	},
+	"unit_tests": {
+		"command": "pnpm exec vitest run src/",
+		"total": 15,
+		"passed": 15,
+		"failed": 0
+	},
+	"e2e_tests": {
+		"browser": "Chromium",
+		"command": "pnpm exec playwright test --project=chromium",
+		"passed": 3,
+		"failed": 0,
+		"skipped": 0,
+		"flaky": 0
+	},
+	"browser_javascript_errors": [],
+	"invalid_zod_form_sent_no_post": true,
+	"loading_screenshot_network_latency_ms": 1500,
+	"persistent_data_unchanged": true,
+	"original_seed_users_unchanged": true,
+	"temporary_e2e_fixtures_removed": true,
+	"persistent_counts": {
+		"users": 11,
+		"original_seed_users": 10,
+		"tariffs": 3,
+		"clients": 1,
+		"subscriptions": 1
+	},
+	"network_evidence": {
+		"application": "Chromium DevTools, real Network panel",
+		"filter": "domain:localhost",
+		"cache_disabled": true,
+		"requests": [
+			{
+				"method": "GET",
+				"url": "http://localhost:4000/v1/tariffs",
+				"status": 200
+			},
+			{
+				"method": "GET",
+				"url": "http://localhost:4000/v1/clients",
+				"status": 200
+			},
+			{
+				"method": "GET",
+				"url": "http://localhost:4000/v1/subscriptions",
+				"status": 200
+			},
+			{
+				"method": "GET",
+				"url": "http://localhost:4000/v1/subscriptions",
+				"status": 200
+			}
+		]
+	},
+	"screenshots": [
+		"screenshots/01-tariffs.png",
+		"screenshots/02-loading.png",
+		"screenshots/03-zod-validation.png",
+		"screenshots/04-login.png",
+		"screenshots/05-subscriptions.png",
+		"screenshots/06-network.png"
+	]
+}
